@@ -1,0 +1,12 @@
+.env
+.git
+.gitignore
+logs/
+scripts/
+README.md
+LICENSE
+*.log
+__pycache__/
+.venv/
+refresh_token.txt
+token.txt
